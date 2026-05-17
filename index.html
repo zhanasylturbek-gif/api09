@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets Fact Site - Earth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500&family=League+Spartan:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'League Spartan', sans-serif;
+            background-color: #070724;
+            background-image: url('./assets/background-stars.svg');
+            color: white;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1110px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        header h2 {
+            font-family: 'Antonio', sans-serif;
+            font-size: 28px;
+            margin: 0;
+            letter-spacing: -1.05px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            gap: 33px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .main-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 126px;
+        }
+
+        .image-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .image-container img {
+            width: 450px;
+            height: auto;
+        }
+
+        .info-container {
+            max-width: 350px;
+        }
+
+        h1 {
+            font-family: 'Antonio', sans-serif;
+            font-size: 80px;
+            text-transform: uppercase;
+            margin: 0 0 23px 0;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 25px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 24px;
+            height: 150px;
+        }
+
+        .source {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 39px;
+        }
+
+        .source a {
+            color: rgba(255, 255, 255, 0.5);
+            font-weight: 700;
+        }
+
+        .tab-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .tab-btn {
+            background-color: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            font-family: 'League Spartan', sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.57px;
+            padding: 12px 28px;
+            cursor: pointer;
+            text-align: left;
+            transition: 0.3s;
+            display: flex;
+        }
+
+        .tab-btn span {
+            opacity: 0.5;
+            margin-right: 28px;
+        }
+
+        .tab-btn:hover {
+            background-color: rgba(216, 216, 216, 0.2);
+            border-color: transparent;
+        }
+
+        .tab-btn.active {
+            background-color: #6D2ED5;
+            border-color: #6D2ED5;
+        }
+
+        .stats-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 87px;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            flex: 1;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 20px 23px;
+        }
+
+        .stat-label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .stat-value {
+            font-family: 'Antonio', sans-serif;
+            font-size: 40px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .stats-container {
+                flex-direction: column;
+            }
+            .tab-buttons {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h2>The Planets</h2>
+            <nav>
+                <a href="#">MERCURY</a>
+                <a href="#">VENUS</a>
+                <a href="#">EARTH</a>
+                <a href="#">MARS</a>
+                <a href="#">JUPITER</a>
+                <a href="#">SATURN</a>
+                <a href="#">URANUS</a>
+                <a href="#">NEPTUNE</a>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="image-container">
+                <img id="planet-image" src="Снимок экрана 2026-05-12 в 15.41 (фон удален).36.png" alt="Earth">
+            </div>
+
+            <div class="info-container">
+                <h1>Earth</h1>
+                <p id="planet-description">Third planet from the Sun and the only known planet to harbor life. About 29.2% of Earth’s surface is land with remaining 70.8% is covered with water. Earth’s distance from the Sun, physical properties and geological history have allowed life to evolve and thrive.</p>
+                
+                <div class="source">
+                    Source : <a id="source-link" href="https://en.wikipedia.org/wiki/Earth" target="_blank">Wikipedia</a>
+                </div>
+
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-type="overview">
+                        <span>01</span> Overview
+                    </button>
+                    <button class="tab-btn" data-type="structure">
+                        <span>02</span> Internal Structure
+                    </button>
+                    <button class="tab-btn" data-type="geology">
+                        <span>03</span> Surface Geology
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <span class="stat-label">Rotation Time</span>
+                <h2 class="stat-value">0.99 Days</h2>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Revolution Time</span>
+                <h2 class="stat-value">365.26 Days</h2>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Radius</span>
+                <h2 class="stat-value">6,371 KM</h2>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Average Temp.</span>
+                <h2 class="stat-value">16°C</h2>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const planetData = {
+            overview: {
+                content: "Third planet from the Sun and the only known planet to harbor life. About 29.2% of Earth’s surface is land with remaining 70.8% is covered with water. Earth’s distance from the Sun, physical properties and geological history have allowed life to evolve and thrive.",
+                source: "https://en.wikipedia.org/wiki/Earth",
+                image: "Снимок экрана 2026-05-12 в 15.41 (фон удален).36.png"
+            },
+            structure: {
+                content: "Earth's interior is generally divided into three layers: a central core, a rocky mantle and a solid crust. It has an active inner core of solid iron and a liquid outer core that generates the planet's magnetic field.",
+                source: "https://en.wikipedia.org/wiki/Earth#Internal_structure",
+                image: "path_to_internal_image.png"
+            },
+            geology: {
+                content: "The total surface area of Earth is about 510 million km2. The continental crust consists of lower density rocks such as the igneous rocks granite and andesite. Less common is basalt, a denser volcanic rock.",
+                source: "https://en.wikipedia.org/wiki/Earth#Surface",
+                image: "Снимок экрана 2026-05-12 в 15.41 (фон удален).36.png"
+            }
+        };
+
+        const buttons = document.querySelectorAll('.tab-btn');
+        const descriptionEl = document.getElementById('planet-description');
+        const imageEl = document.getElementById('planet-image');
+        const sourceLink = document.getElementById('source-link');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const type = btn.getAttribute('data-type');
+                
+                descriptionEl.textContent = planetData[type].content;
+                sourceLink.href = planetData[type].source;
+                imageEl.src = planetData[type].image;
+            });
+        });
+    </script>
+</body>
+</html>
